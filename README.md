@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Vinish Enugula 👋
 
-<!--
-**vinishenugula-bit/vinishenugula-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **AI/ML Developer & Engineering Student**  
+> Building practical Generative AI tools, voice assistants, and rapid prototypes.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Working On
+- 🤖 Exploring multimodal AI workflows, prompt engineering, and LLM integrations using the Google GenAI SDK.
+- 🎓 Serving as a **Google Student Ambassador**.
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** Python, C, JavaScript, SQL,pytorch.
+- **AI & ML:** Prompt Engineering, Google AI Studio, Google GenAI SDK, Multimodal AI
+- **Tools & Platforms:** Git, GitHub, VS Code, Android Studio
+
+---
+
+### 📊 GitHub Highlights
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vinishenugula-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="Vinish's GitHub Stats" />
+</p>
+
+---
+
+### 🌐 Connect With Me
+- **LinkedIn:** [linkedin.com/in/vinish-enugula](https://www.linkedin.com/in/vinish-enugula)
+- **Instagram / Creator:** [@aiwithvinish](https://www.instagram.com/aiwithvinish)
+- **Email:** vinishenugula2007@gmail.com
