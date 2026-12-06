@@ -12,7 +12,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-- **Languages:** Python, C, JavaScript, SQL,pytorch.
+- **Languages:** Python, C, JavaScript, SQL,PyTorch.
 - **AI & ML:** Prompt Engineering, Google AI Studio, Google GenAI SDK, Multimodal AI
 - **Tools & Platforms:** Git, GitHub, VS Code, Android Studio
 
