@@ -18,14 +18,6 @@
 
 ---
 
-### 📊 GitHub Highlights
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vinishenugula-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="Vinish's GitHub Stats" />
-</p>
-
----
-
 ### 🌐 Connect With Me
 - **LinkedIn:** [linkedin.com/in/vinish-enugula](https://www.linkedin.com/in/vinish-enugula)
 - **Instagram / Creator:** [@aiwithvinish](https://www.instagram.com/aiwithvinish)
